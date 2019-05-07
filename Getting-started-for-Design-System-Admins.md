@@ -1,4 +1,4 @@
-If you maintain a Design System / symbol library for your team and you'd like to use the `☁️ Design System plugin`, it's easy to get started. You can check out the [example library](https://sketch.cloud/add-library/g7gJr) or follow the instructions below:
+If you maintain a Design System / symbol library for your team and you'd like to use the **☁️Design System plugin**, it's easy to get started. You can check out the [example library](https://sketch.cloud/add-library/yddKE) or follow the instructions below:
 
 ## Instructions
 
@@ -13,7 +13,7 @@ If you maintain a Design System / symbol library for your team and you'd like to
 
    !StickerSection @Section1
    title: First section
-   description: A description
+   description: 'A description' <-- Basic HTML markups allowed
 
    !StickerSection @Section1.SubSection
    title: Sub-section
@@ -21,8 +21,16 @@ If you maintain a Design System / symbol library for your team and you'd like to
 
    !StickerSection @Section2
    title: Another section
-   description: |
+   description: '
+     <b>Add multi line message</b>
+     <br/>
      This one's got cool stickers in it.
+     <ul>
+       <li>You can</li>
+       <li>add</li>
+       <li>Lists, too!</li>
+     </ul>
+   '
    links:
    - title: See the spec
    - url: https://path.to/spec
