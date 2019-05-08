@@ -3,7 +3,7 @@
 ### Welcome to Sketch Cloud Design System!
 
 This is the section to get you started with your 
-Simplest way to <i>build</i> and <i>manage</i> your Design System. Brings design documentation and components together. <br/>
+Simplest way to <i>build</i> and <i>manage</i> your Design System and bring design documentation and components together. <br/>
 
 
 [![GitHub Release](https://github-basic-badges.herokuapp.com/release/pratikjshah/sketch-cloud-design-system.svg)]()
